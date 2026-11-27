@@ -111,8 +111,6 @@ The SQL analysis queries are grouped by purpose in the repository:
 - **Exploratory data analysis (EDA):** ride distribution by rider category and temporal ride distribution.
 - **Business analysis:** ride duration, seasonal, monthly, weekly, hourly, and bike-type patterns.
 
-Duration-based calculations exclude records with zero or negative durations and rides lasting 24 hours or more, as described above.
-
 ## Dashboard preview
 
 The Tableau dashboard brings the main comparisons together, including overall ride behavior, when riders use the bikes, and how ride duration varies by day and season.
