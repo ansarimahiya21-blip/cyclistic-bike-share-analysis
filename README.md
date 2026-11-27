@@ -1,6 +1,6 @@
 # Cyclistic Bike-Share Analysis
 
-## Project overview
+## Project Overview
 
 This project looks at how **casual riders** and **annual members** use Cyclistic’s bike-share service. I worked with trip data from **January 2024 to December 2025**, using SQL in BigQuery to check, clean, combine, and analyze the data. I then used Tableau to turn the results into a dashboard.
 
