@@ -223,7 +223,7 @@ cyclistic-bike-share-analysis/
 
 ## References and acknowledgements
 
-- **Google Data Analytics Professional Certificate – Cyclistic case study:** *Case Study 1: How does a bike-share navigate speedy success?*
+- **Google Data Analytics Professional Certificate – Case Study 1: How does a bike-share navigate speedy success?**
 - **Divvy System Data:** [https://divvybikes.com/system-data](https://divvybikes.com/system-data)
 - **Divvy Data License Agreement:** [https://divvybikes.com/data-license-agreement](https://divvybikes.com/data-license-agreement)
 - **Google BigQuery documentation:** [https://cloud.google.com/bigquery/docs](https://cloud.google.com/bigquery/docs)
