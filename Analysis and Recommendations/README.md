@@ -14,7 +14,7 @@ The presentation highlights key differences in riding behavior between casual ri
 - Marketing recommendations and campaign strategy
 
 ## View Presentation
-[Download the Cyclistic Data Analysis Presentation](https://github.com/ansarimahiya21-blip/cyclistic-bike-share-analysis/raw/refs/heads/main/Analysis%20and%20Recommendations/Cyclistic-Data-Analysis-Presentation.pptx)
+[Download the Cyclistic Data Analysis Presentation](https://github.com/ansarimahiya21-blip/cyclistic-bike-share-analysis/raw/refs/heads/main/Analysis%20and%20Recommendations/cyclistic_data_analysis_presentation.pptx)
 
 | File | Description |
 |---|---|
