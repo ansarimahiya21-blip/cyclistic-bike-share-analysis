@@ -41,7 +41,12 @@ The source files are not included in this repository because of their size. Plea
 | Google BigQuery | Loading, validating, cleaning, consolidating, and querying the trip data |
 | SQL | Data integrity checks, data preparation, transformations, and analysis |
 | Tableau | Building the visualizations and interactive dashboard |
+| Microsoft PowerPoint | Presenting business insights and communicating marketing recommendations |
 | GitHub | Version control and documentation of the project |
+
+## Data selection
+
+I selected January 2024 to December 2025 because it provides recent data across two complete years, capturing seasonal variations in riding behaviour and allowing for year-on-year comparisons. I excluded 2026 data to avoid the bias that could arise from analysing an incomplete year.
 
 ## Data preparation and processing
 
@@ -147,7 +152,7 @@ The seasonal and monthly views show higher casual-rider activity in spring, summ
 
 ### 1. Run weekend-focused membership campaigns
 
-**Why:** Weekends account for a larger share of casual rides than member rides, and casual trips are also longer on average. Cyclistic could test weekend messaging that explains how annual membership compares with casual passes for people who ride regularly on weekends. The message should focus on clear, verified pass benefits rather than assuming every longer ride would be cheaper under a membership.
+**Why:** Weekends account for a larger share of casual rides than member rides, and casual trips are also longer on average. Cyclistic could test weekend campaigns that explain how annual membership compares with casual passes for people who ride regularly on weekends. The message should focus on clear, verified pass benefits rather than assuming every longer ride would be cheaper under a membership.
 
 ### 2. Reach potential members around weekday commute periods
 
@@ -203,15 +208,18 @@ cyclistic-bike-share-analysis/
 └── Visualizations/
     ├── README.md
     └── dashboard_preview.png
+│
+└── Analysis and Recommendations/
+    ├── README.md
+    └── cyclistic_data_analysis_presentation_preview.pdf
+    └── cyclistic_data_analysis_presentation.pptx
 ```
-
-The `SQL/` folders follow the analysis workflow: first checking data quality, then cleaning and combining the monthly tables, exploring the overall and temporal patterns, and finally answering the business questions. The `Visualizations/` folder contains the Tableau dashboard materials and the preview image shown above.
 
 ## How to explore the project
 
 1. Start with the SQL folders in [`SQL/`](SQL/) and follow the workflow from data checks through cleaning, EDA, and business analysis.
-2. Open [`Visualizations/`](Visualizations/) to explore the Tableau dashboard and its supporting exports.
-3. Use the findings and recommendations above to see how the analysis connects back to Cyclistic’s membership-growth goal.
+2. Open [`Visualizations/`](Visualizations/) to explore the Tableau dashboard.
+3. Open [`Analysis and Recommendations/`](Analysis and Recommendations/) to explore the findings and marketing recommendations and see how the analysis connects back to Cyclistic’s membership-growth goal.
 
 ## References and acknowledgements
 
