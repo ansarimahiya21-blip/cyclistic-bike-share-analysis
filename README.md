@@ -219,7 +219,7 @@ cyclistic-bike-share-analysis/
 
 1. Start with the SQL folders in [`SQL/`](SQL/) and follow the workflow from data checks through cleaning, EDA, and business analysis.
 2. Open [`Visualizations/`](Visualizations/) to explore the Tableau dashboard.
-3. Open [`Analysis and Recommendations/`](Analysis and Recommendations/) to explore the findings and marketing recommendations and see how the analysis connects back to Cyclistic’s membership-growth goal.
+3. Open [`Analysis and Recommendations/`](Analysis-and-Recommendations/) to explore the findings and marketing recommendations and see how the analysis connects back to Cyclistic’s membership-growth goal.
 
 ## References and acknowledgements
 
