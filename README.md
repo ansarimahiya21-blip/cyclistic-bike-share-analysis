@@ -1,6 +1,6 @@
 # Cyclistic Bike-Share Analysis
 
-## Project overview
+## Project Overview
 
 This project looks at how **casual riders** and **annual members** use Cyclistic’s bike-share service. I worked with trip data from **January 2024 to December 2025**, using SQL in BigQuery to check, clean, combine, and analyze the data. I then used Tableau to turn the results into a dashboard.
 
@@ -110,8 +110,6 @@ The SQL analysis queries are grouped by purpose in the repository:
 
 - **Exploratory data analysis (EDA):** ride distribution by rider category and temporal ride distribution.
 - **Business analysis:** ride duration, seasonal, monthly, weekly, hourly, and bike-type patterns.
-
-Duration-based calculations exclude records with zero or negative durations and rides lasting 24 hours or more, as described above.
 
 ## Dashboard preview
 
