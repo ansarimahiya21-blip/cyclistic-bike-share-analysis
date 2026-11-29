@@ -18,5 +18,5 @@ The presentation highlights key differences in riding behavior between casual ri
 
 | File | Description |
 |---|---|
-| Cyclistic-Data-Analysis-Presentation-Preview.pdf | View the presentation (PDF) |
-| Cyclistic-Data-Analysis-Presentation.pptx | Download the PowerPoint presentation |
+| cyclistic_data_analysis_presentation_preview.pdf | View the presentation (PDF) |
+| cyclistic_data_analysis_presentation.pptx | Download the PowerPoint presentation |
