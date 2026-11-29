@@ -209,7 +209,7 @@ cyclistic-bike-share-analysis/
     ├── README.md
     └── dashboard_preview.png
 │
-└── Analysis and Recommendations/
+└── Analysis-and-Recommendations/
     ├── README.md
     └── cyclistic_data_analysis_presentation_preview.pdf
     └── cyclistic_data_analysis_presentation.pptx
